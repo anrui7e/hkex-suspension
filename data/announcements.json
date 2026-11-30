@@ -1,5 +1,57 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1130/2026113000296_c.pdf",
+    "date": "2026-11-30",
+    "time": "13:05",
+    "stockName": "上海實業環境",
+    "stockCode": "00807",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000296_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1130/2026113000300_c.htm",
+    "date": "2026-11-30",
+    "time": "13:04",
+    "stockName": "上海實業環境",
+    "stockCode": "00807",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000300_c.htm"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1130/2026113000290_c.pdf",
+    "date": "2026-11-30",
+    "time": "12:57",
+    "stockName": "九方智投控股",
+    "stockCode": "09636",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [內幕消息 &#x2f; 短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000290_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1130/2026113000278_c.htm",
+    "date": "2026-11-30",
+    "time": "12:42",
+    "stockName": "九方智投控股",
+    "stockCode": "09636",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000278_c.htm"
+  },
+  {
     "id": "/listedco/listconews/sehk/2026/1130/2026113000094_c.htm",
     "date": "2026-11-30",
     "time": "08:52",
