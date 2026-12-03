@@ -1,5 +1,31 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1203/2026120202586_c.pdf",
+    "date": "2026-12-03",
+    "time": "08:45",
+    "stockName": "業聚醫療",
+    "stockCode": "06929",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌 &#x2f; 內幕消息]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120202586_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1203/2026120300052_c.htm",
+    "date": "2026-12-03",
+    "time": "08:35",
+    "stockName": "業聚醫療",
+    "stockCode": "06929",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120300052_c.htm"
+  },
+  {
     "id": "/listedco/listconews/sehk/2026/1202/2026120202170_c.pdf",
     "date": "2026-12-02",
     "time": "19:42",
