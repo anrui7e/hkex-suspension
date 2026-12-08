@@ -1,5 +1,57 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1208/2026120800212_c.pdf",
+    "date": "2026-12-08",
+    "time": "10:03",
+    "stockName": "雅居樂集團",
+    "stockCode": "03383",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800212_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1208/2026120800154_c.pdf",
+    "date": "2026-12-08",
+    "time": "09:31",
+    "stockName": "雅生活服務",
+    "stockCode": "03319",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800154_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1208/2026120800142_c.htm",
+    "date": "2026-12-08",
+    "time": "08:45",
+    "stockName": "雅居樂集團",
+    "stockCode": "03383",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800142_c.htm"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1208/2026120800140_c.htm",
+    "date": "2026-12-08",
+    "time": "08:45",
+    "stockName": "雅生活服務",
+    "stockCode": "03319",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800140_c.htm"
+  },
+  {
     "id": "/listedco/listconews/gem/2026/1207/2026120701646_c.pdf",
     "date": "2026-12-07",
     "time": "21:41",
