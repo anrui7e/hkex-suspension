@@ -1,5 +1,61 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1211/2026121101530_c.pdf",
+    "date": "2026-12-11",
+    "time": "20:55",
+    "stockName": "福壽園",
+    "stockCode": "01448",
+    "title": "復牌進度季度更新；及\n繼續暫停買賣",
+    "group": "长期停牌公司进展",
+    "nature": "繼續停牌",
+    "attention": [],
+    "category": "公告及通告 - [內幕消息 &#x2f; 停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101530_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/gem/2026/1211/2026121101516_c.pdf",
+    "date": "2026-12-11",
+    "time": "20:48",
+    "stockName": "寶積資本",
+    "stockCode": "08168",
+    "title": "(1) 委任獨立非執行董事(2) 審核委員會組成變更(3) 獨立調查委員會組成變更(4) 恢復遵守GEM上市規則及(5) 繼續暫停買賣",
+    "group": "长期停牌公司进展",
+    "nature": "繼續停牌",
+    "attention": [],
+    "category": "公告及通告 - [更換董事或重要行政職能或職責的變更 &#x2f; 更換審核委員會成員 &#x2f; 停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1211/2026121101516_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1211/2026121101288_c.pdf",
+    "date": "2026-12-11",
+    "time": "19:19",
+    "stockName": "冠軍科技集團",
+    "stockCode": "00092",
+    "title": "有關委任核數師之補充公告及繼續暫停買賣",
+    "group": "长期停牌公司进展",
+    "nature": "繼續停牌",
+    "attention": [
+      "核数师辞任"
+    ],
+    "category": "公告及通告 - [更換核數師 &#x2f; 停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101288_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1211/2026121100958_c.pdf",
+    "date": "2026-12-11",
+    "time": "18:03",
+    "stockName": "天譽置業 / SKYFAME B3311 / SKYFAME B3311B / SKYFAME B3111B / SKYFAME B3211 / SKYFAME B3111",
+    "stockCode": "00059 / 05311 / 05379 / 05567 / 05602 / 05855",
+    "title": "澄清公告 - 有關於二零二六年十二月十七日舉行之股東特別大會之代表委任表格及繼續暫停買賣",
+    "group": "长期停牌公司进展",
+    "nature": "繼續停牌",
+    "attention": [
+      "收购合并"
+    ],
+    "category": "公告及通告 - [《收購守則》所指的受要約公司刊發的公告 &#x2f; 集團重組或協議安排 &#x2f; 發行人、其控股公司或主要附屬公司結束營業及清盤 &#x2f; 資本重組 &#x2f; 更改每手買賣單位 &#x2f; 根據特定授權發行股份 &#x2f; 須予披露的交易 &#x2f; 關連交易 &#x2f; 內幕消息 &#x2f; 停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100958_c.pdf"
+  },
+  {
     "id": "/listedco/listconews/sehk/2026/1211/2026121100318_c.pdf",
     "date": "2026-12-11",
     "time": "13:05",
