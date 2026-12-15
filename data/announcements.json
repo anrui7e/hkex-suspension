@@ -1,5 +1,57 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1215/2026121500188_c.pdf",
+    "date": "2026-12-15",
+    "time": "12:06",
+    "stockName": "聯洋智能控股",
+    "stockCode": "01561",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121500188_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1215/2026121500108_c.htm",
+    "date": "2026-12-15",
+    "time": "09:38",
+    "stockName": "聯洋智能控股",
+    "stockCode": "01561",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121500108_c.htm"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1214/2026121401694_c.pdf",
+    "date": "2026-12-14",
+    "time": "22:50",
+    "stockName": "多牛科技",
+    "stockCode": "01961",
+    "title": "(1)委任非執行董事；(2)委任獨立非執行董事；(3)董事委員會組成變動；(4)重新遵守上市規則第3.10、3.10A、3.21、3.25及3.27A條；及(5)繼續暫停買賣",
+    "group": "长期停牌公司进展",
+    "nature": "繼續停牌",
+    "attention": [],
+    "category": "公告及通告 - [更換董事或重要行政職能或職責的變更 &#x2f; 更換審核委員會成員 &#x2f; 更換提名委員會成員 &#x2f; 更換薪酬委員會成員 &#x2f; 停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121401694_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1214/2026121401504_c.pdf",
+    "date": "2026-12-14",
+    "time": "22:42",
+    "stockName": "十方控股",
+    "stockCode": "01831",
+    "title": "內幕消息\n有關農產品銷售業務款項追討爭議、擬成立獨立調查委員會及審計進展之更新及繼續暫停買賣",
+    "group": "长期停牌公司进展",
+    "nature": "繼續停牌",
+    "attention": [],
+    "category": "公告及通告 - [內幕消息]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121401504_c.pdf"
+  },
+  {
     "id": "/listedco/listconews/sehk/2026/1211/2026121101530_c.pdf",
     "date": "2026-12-11",
     "time": "20:55",
