@@ -1,5 +1,31 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1221/2026121801736_c.pdf",
+    "date": "2026-12-21",
+    "time": "12:45",
+    "stockName": "HF24 I SGPCS-R / HF24 I B2712-R / HF24 I B2810-R",
+    "stockCode": "84542 / 85000 / 85077",
+    "title": "暫停買賣",
+    "group": "新增停牌",
+    "nature": "暫停買賣",
+    "attention": [],
+    "category": "(修改後標題) 債券及結構性產品 - [停牌 － 債務證券]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026121801736_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/gem/2026/1221/2026122100272_c.pdf",
+    "date": "2026-12-21",
+    "time": "11:21",
+    "stockName": "環球戰略集團",
+    "stockCode": "08007",
+    "title": "暫停買賣",
+    "group": "新增停牌",
+    "nature": "暫停買賣",
+    "attention": [],
+    "category": "公告及通告 - [停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122100272_c.pdf"
+  },
+  {
     "id": "/listedco/listconews/sehk/2026/1221/2026122100172_c.pdf",
     "date": "2026-12-21",
     "time": "08:48",
