@@ -1,5 +1,44 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1221/2026122100172_c.pdf",
+    "date": "2026-12-21",
+    "time": "08:48",
+    "stockName": "川控股",
+    "stockCode": "01420",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100172_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1221/2026122100198_c.htm",
+    "date": "2026-12-21",
+    "time": "08:47",
+    "stockName": "川控股",
+    "stockCode": "01420",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100198_c.htm"
+  },
+  {
+    "id": "/listedco/listconews/gem/2026/1221/2026122100196_c.htm",
+    "date": "2026-12-21",
+    "time": "08:47",
+    "stockName": "環球戰略集團",
+    "stockCode": "08007",
+    "title": "交易所通告 - 停牌",
+    "group": "新增停牌",
+    "nature": "停牌",
+    "attention": [],
+    "category": "公告及通告 - [停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122100196_c.htm"
+  },
+  {
     "id": "/listedco/listconews/gem/2026/1220/2026122000022_c.pdf",
     "date": "2026-12-20",
     "time": "18:19",
