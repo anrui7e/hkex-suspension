@@ -1,5 +1,44 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1229/2026122900174_c.pdf",
+    "date": "2026-12-29",
+    "time": "09:44",
+    "stockName": "中國三迪",
+    "stockCode": "00910",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900174_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1229/2026122900132_c.htm",
+    "date": "2026-12-29",
+    "time": "08:49",
+    "stockName": "喆麗控股",
+    "stockCode": "02209",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900132_c.htm"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1229/2026122900126_c.htm",
+    "date": "2026-12-29",
+    "time": "08:37",
+    "stockName": "中國三迪",
+    "stockCode": "00910",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900126_c.htm"
+  },
+  {
     "id": "/listedco/listconews/sehk/2026/1228/2026122801584_c.pdf",
     "date": "2026-12-28",
     "time": "22:58",
