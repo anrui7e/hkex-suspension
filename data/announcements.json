@@ -1,5 +1,31 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1230/2026123000312_c.pdf",
+    "date": "2026-12-30",
+    "time": "14:41",
+    "stockName": "天璽曜１１",
+    "stockCode": "01010",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123000312_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1230/2026123000300_c.htm",
+    "date": "2026-12-30",
+    "time": "13:24",
+    "stockName": "天璽曜１１",
+    "stockCode": "01010",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123000300_c.htm"
+  },
+  {
     "id": "/listedco/listconews/sehk/2026/1229/2026122901167_c.pdf",
     "date": "2026-12-29",
     "time": "19:14",
