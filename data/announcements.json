@@ -1,5 +1,31 @@
 [
   {
+    "id": "/listedco/listconews/sehk/2026/1231/2026123100014_c.pdf",
+    "date": "2026-12-31",
+    "time": "08:46",
+    "stockName": "佳源服務",
+    "stockCode": "01153",
+    "title": "短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100014_c.pdf"
+  },
+  {
+    "id": "/listedco/listconews/sehk/2026/1231/2026123100130_c.htm",
+    "date": "2026-12-31",
+    "time": "08:43",
+    "stockName": "佳源服務",
+    "stockCode": "01153",
+    "title": "交易所通告 - 短暫停牌",
+    "group": "新增停牌",
+    "nature": "短暫停牌",
+    "attention": [],
+    "category": "公告及通告 - [短暫停牌]",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100130_c.htm"
+  },
+  {
     "id": "/listedco/listconews/gem/2026/1230/2026123001748_c.pdf",
     "date": "2026-12-30",
     "time": "22:25",
